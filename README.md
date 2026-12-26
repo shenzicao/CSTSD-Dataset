@@ -1,6 +1,6 @@
 # CSTSD: Traffic Sign Detection Dataset
 
-This repository distributes the frozen CSTSD release used for traffic-sign detection experiments. The release contains the original images and their YOLO-format annotations only. The separate exploratory augmentation directory from the local working tree is intentionally excluded from the public release.
+This repository distributes the frozen CSTSD v1.0 release used for traffic-sign detection experiments: the formal training, validation and test images together with their YOLO-format annotations. The separate exploratory `数据增强` working directory is intentionally excluded from the public release. The formal splits are published unchanged from the local dataset used by the training configuration; the identities of individual augmented images within those formal splits are not separately labeled by the source files.
 
 ## Release contents
 
