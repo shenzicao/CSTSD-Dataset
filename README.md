@@ -45,6 +45,8 @@ Verify each downloaded part against [`SHA256SUMS.txt`](SHA256SUMS.txt) before ex
 
 [`statistics.json`](statistics.json) records the verified counts of images, annotations, and object instances per split and class. All counts were computed from the released files, without reading `labels.cache` or the excluded augmentation directory.
 
+[`scale_statistics.csv`](scale_statistics.csv) reports object-scale counts overall and for every class and split. Bounding-box width and height are scaled to the 640×640 network input. Object area is `(normalized_width × 640) × (normalized_height × 640)`. The bins are small: area < 1,024 px² (32²); medium: 1,024 ≤ area < 9,216 px²; and large: area ≥ 9,216 px² (96²). Across all 12,041 instances, 10,647 are small (88.42%), 1,258 are medium (10.45%), and 136 are large (1.13%). The exact area definition and thresholds are also stored in [`scale_statistics_metadata.json`](scale_statistics_metadata.json).
+
 ## Intended use
 
 The release is intended for non-commercial research reproducibility and comparative evaluation of traffic-sign detection methods. Please cite the associated SG-YOLO manuscript when it becomes available.

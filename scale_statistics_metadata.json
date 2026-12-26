@@ -1,0 +1,15 @@
+{
+  "area_definition": "normalized bbox width and height scaled to 640x640 network input; area=(width*640)*(height*640)",
+  "thresholds_pixels_squared": {
+    "small": "area < 1024 (32^2)",
+    "medium": "1024 <= area < 9216 (96^2)",
+    "large": "area >= 9216"
+  },
+  "totals": {
+    "instances": 12041,
+    "small": 10647,
+    "medium": 1258,
+    "large": 136
+  },
+  "source_files": "official train/val/test label txt files only; no labels.cache or exploratory augmentation directory"
+}
