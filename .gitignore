@@ -1,0 +1,11 @@
+# Local staging and release transfer artifacts are not committed.
+*.part-*
+*.tar
+*.tar.*
+*.zip
+*.7z
+*.engine
+*.onnx
+*.pt
+__pycache__/
+
